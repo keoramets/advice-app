@@ -4,7 +4,7 @@
 
 A single-card app that retrieves a short piece of advice and its reference number from the Advice Slip API.
 
-[![Advice generator homepage](https://raw.githubusercontent.com/keoramets/julius-portfolio-website/bf85e342d9e8867324977ae8ba4236f391b25b3c/docs/previews/advice-app.jpg)](https://keoramets.github.io/advice-app/)
+[![Advice generator homepage](https://raw.githubusercontent.com/keoramets/julius-portfolio-website/main/docs/previews/advice-app.jpg)](https://keoramets.github.io/advice-app/)
 
 ## Try it
 
