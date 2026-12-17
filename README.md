@@ -1,69 +1,21 @@
-# Frontend Mentor - Advice generator app solution
-(./design/desktop-preview.jpg)
+# Advice generator
 
-This is a solution to the [Advice generator app challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/advice-generator-app-QdUG-13db). Frontend Mentor challenges help you improve your coding skills by building realistic projects.
+[View live site](https://keoramets.github.io/advice-app/) · [Portfolio](https://keoramets.github.io/julius-portfolio-website/)
 
-## Table of contents
+A single-card app that retrieves a short piece of advice and its reference number from the Advice Slip API.
 
-- [Overview](#overview)
-  - [The challenge](#the-challenge)
-  - [Screenshot](#screenshot)
-  - [Links](#links)
-- [My process](#my-process)
-  - [Built with](#built-with)
-  - [What I learned](#what-i-learned)
-  - [Continued development](#continued-development)
-  - [Useful resources](#useful-resources)
-- [Author](#author)
-- [Acknowledgments](#acknowledgments)
+[![Advice generator homepage](https://raw.githubusercontent.com/keoramets/julius-portfolio-website/bf85e342d9e8867324977ae8ba4236f391b25b3c/docs/previews/advice-app.jpg)](https://keoramets.github.io/advice-app/)
 
-**Note: Delete this note and update the table of contents based on what sections you keep.**
+## Try it
 
-## Overview
+Select the dice button to request another result. The service can briefly cache responses, so consecutive requests may return the same advice.
 
-### The challenge
+## Implementation
 
-Users should be able to generate random advice notes.
+[app.js](app.js) fetches JSON when the page loads and on button clicks, then updates the card in place. The demo needs an internet connection.
 
-- 
+I built this as a [Frontend Mentor challenge](https://www.frontendmentor.io/challenges/advice-generator-app-QdUG-13db). The challenge supplied the design brief and assets.
 
-### Screenshot
+## Run locally
 
-![](./design/desktop-preview.jpg)
-
-### Links
-
-- Solution URL: (https://your-solution-url.com)
-- Live Site URL: (https://keoramets.github.io/advice-app/)
-
-## My process
-
-### Built with
-
-- Semantic HTML5 markup
-- CSS custom properties
-- Flexbox
-- CSS Grid
-- Mobile-first workflow
-
-
-### What I learned
-
-Learnt how to use the FetchAPI.
-
-### Continued development
-
-I plan to implement Raect in the project.
-
-
-### Useful resources
-
-- [MDN Docs](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch) - This helped me impelment the fetch API.
-
-
-## Author
-
-- Website - [Nyasha Choga]
-- Frontend Mentor - [@keoramets](https://www.frontendmentor.io/profile/keoramets)
-- Twitter - [@ChogaNyasha](https://www.twitter.com/yourusername)
-
+From the repository root, run `python -m http.server 8000` with Python 3 and open [localhost:8000](http://localhost:8000/).
